@@ -1,117 +1,67 @@
-# Hey there! I'm Gandham Venkatesh
+# Venkatesh Gandham
 
-### 🚀 Passionate Developer | 🛠️ Tech Explorer | 🎓 B.Tech 4th Year Student
+**Full-stack software engineer · AI and computer vision · LLM evaluation**
 
-I'm currently pursuing my **Bachelor of Technology**, and I’m deeply interested in everything from **AI** to **Android & Full Stack Development**. I love building real-world projects and experimenting with offline AI tools.
+Hyderabad, India · Open to full-stack, backend and AI engineering roles in India, remote, or abroad with visa sponsorship
 
----
+[LinkedIn](https://www.linkedin.com/in/venkateshgandham) · [Email](mailto:venkateshgandham1004@gmail.com) · [TunePixel Studio](https://tunepixelstudio.com)
 
-### ✨ About Me
-- **Name**: Gandham Venkatesh  
-- **Email**: [sparkyvenkat999@gmail.com](mailto:sparkyvenkat999@gmail.com)  
-- **Year**: 4th Year B.Tech  
-- **Focus**: Building useful tools, exploring AI, Android & Web Dev  
-- **LinkedIn**: [linkedin.com/in/venkateshgandham](https://linkedin.com/in/venkateshgandham)  
-- **GitHub**: [github.com/gandham-venkatesh](https://github.com/gandham-venkatesh)
+I build AI products end to end, from the API and job queue to the model and the interface. I solo-built TunePixel Studio, a live B2B SaaS for car dealerships, and I designed adversarial evaluation tasks for frontier language models at Handshake AI.
 
----
+## Experience
 
-### 🧰 Tech Stack
+### Founder & Full-Stack Engineer · [TunePixel Studio](https://tunepixelstudio.com)
 
-- **Languages**: Java, JavaScript, TypeScript, C, Python, HTML, CSS  
-- **Frontend**: HTML, CSS, JavaScript, React, React (TypeScript)  
-- **Backend**: Node.js, Express.js, Flask, FastAPI  
-- **Mobile**: Java for Android, Termux integration  
-- **AI & Tools**: TinyLLaMA, llama.cpp, n8n, LangChain (basics), Agentic AI systems  
-- **Databases**: SQLite, PostgreSQL (learning)  
-- **Dev Tools**: Git, GitHub, VS Code, Postman, Android Studio, Docker  
-- **Other Interests**: Custom ROMs, Rooting, Kernel Tweaks, Offline-first systems
+*Aug 2025 – present · Hyderabad, India*
 
----
+TunePixel turns car dealers' lot photos into studio-quality marketing images. I built it alone, from architecture to deployment.
 
-### 📚 Currently Exploring
+- **Backend:** FastAPI and SQLAlchemy, a durable job queue (leases, retries, idempotency, circuit breaker) around external AI image and video services, a 360° spin-video pipeline (FFmpeg, PyAV), and a REST API with API keys and HMAC-signed webhooks
+- **Frontend:** a Next.js, React and TypeScript dealer portal with a human review step that checks every image against its source photo, plus an in-browser WebGL photo editor (masking, heal/clone, undo history, before/after)
+- **Computer vision:** a GPU engine that combines SAM 3 segmentation, BiRefNet matting and Blender-rendered studio scenes, plus a U-Net (EfficientNet-b5) glass-segmentation model I trained, raising validation IoU from 0.65 to 0.83 over five training campaigns
+- **Quality and security:** tenant isolation, SSRF protection, brute-force limits and file validation, with every change gated by GitHub Actions CI: 3,700+ backend tests (pytest) plus Vitest and Playwright suites
+- **Workflow:** I coordinate parallel AI coding agents on separate branches, each CI-gated and reviewed before merge (95 branches, 1,200+ commits)
 
-- Building Agentic AI systems  
-- Automation with **n8n** and **LLM pipelines**  
-- LlamaIndex, LangChain basics  
-- AI assistants and tools using offline LLaMA models  
-- Full-stack architecture with **Flask + React (TS)**
+### AI Evaluation Engineer (contract) · Handshake AI
 
----
+*Aug 2026 – Oct 2026 · Remote*
 
-### 🧠 Projects
+- Authored 40+ accepted adversarial evaluation tasks used to benchmark frontier language models, each clearing a 14-stage automated review (task soundness, verifier security, difficulty gating)
+- Calibrated difficulty so that fewer than 40% of agent trials succeed while every task stays solvable by a qualified engineer
+- Wrote deterministic reference simulators in Python for concurrency-heavy domains, including a preemptive real-time kernel with priority inheritance and deadlock-cycle detection
+- Hardened verifiers against reward hacking by root-access agents: anti-tamper digests, symlink-substitution checks and blocking of skipped tests
+- Built a local evaluation harness that measures task difficulty before submission, cutting the feedback cycle from about 2.5 hours to 45 minutes
 
-#### 🧩 CineRecommend – Full Stack Movie Recommender  
-A full-stack movie recommendation web app with **React (TypeScript)** frontend and **Flask REST API** backend.  
-- JWT Authentication  
-- Personalized AI-based recommendation engine  
-- Modern, responsive UI  
-- Built for scalability and user experience
+### Software Developer Intern · Turtil
 
-#### 🧠 Offline GPT  
-Fully offline AI chat app using **Android + Termux + TinyLLaMA**  
-- Integrated FastAPI + llama.cpp for local inference  
-- Dynamic timer based on token count  
-- No internet required at all  
+*May 2025 – Jun 2025 · Hyderabad, India*
 
-#### 🌦️ Weather Forecast API  
-A backend REST API using **Node.js + Express** that fetches real-time weather data via the OpenWeatherMap API.  
-- Clean and structured JSON responses  
-- Secure API key handling using dotenv  
-- Graceful error handling for bad queries  
-- Built to demonstrate core backend concepts
+- Built an AI-based recommendation engine with Python, FastAPI and scikit-learn that combines trained ML models with rule logic to generate personalized nudges
+- Developed and tested its REST APIs and containerized the application with Docker
 
-#### ✅ Node.js CLI To-Do List App  
-A command-line to-do list tool built with **Node.js** using `inquirer`, `yargs`, and `fs`.  
-- Add, list, complete, and delete tasks  
-- JSON-based local storage  
-- Fully interactive CLI with prompts and ID handling  
-- Great showcase of file system usage and CLI design
+## Projects
 
-#### ⏱️ HardType  
-Typing speed game in vanilla JS  
-- 30-second countdown  
-- Real-time WPM tracking  
-- Keyboard interaction + feedback
+- **[LootWatch](https://github.com/Gandham-Venkatesh/offerzone)**: a real-time price-error monitor for Indian stores (Flipkart, Croma, Reliance Digital, Ajio and more) and 27 public Telegram deal channels. It sends prioritized alerts through ntfy with SQLite deduplication and runs every 5 minutes on GitHub Actions, backed by 380+ automated tests. *Python, SQLite, GitHub Actions*
+- **[Offline GPT](https://github.com/Gandham-Venkatesh/OfflineGPT-Android)**: a fully offline AI chat app. An Android frontend talks to a FastAPI and llama.cpp backend on Termux, running TinyLLaMA locally with no internet access. *Android, FastAPI, llama.cpp*
+- **CineRecommend**: a full-stack movie recommender with a React frontend and a Flask REST API with JWT authentication, serving a hybrid scikit-learn recommendation engine. *React, Flask, scikit-learn*
 
-#### 🎮 Pokémon App  
-A fun, responsive React app with **PokéAPI** integration  
-- Fetches and displays Pokémon stats, types, images  
-- Built with reusable React components
+## Tech stack
 
-#### 🎵 Chitra – Mini Music Player  
-Simple music player built using JavaScript  
-- Preloaded song playlist  
-- Play/pause + UI enhancements
+- **Languages:** Python, TypeScript, JavaScript, SQL, Java, C/C++
+- **Backend:** FastAPI, SQLAlchemy, Node.js, Flask, REST APIs, job queues, webhooks, JWT auth
+- **Frontend:** React, Next.js, Tailwind CSS, Zustand, WebGL
+- **Databases:** PostgreSQL, SQLite, Microsoft SQL Server, MongoDB
+- **AI and ML:** PyTorch, U-Net (segmentation_models_pytorch), OpenCV, scikit-learn, Pandas, NumPy, SAM 3, BiRefNet
+- **LLM evaluation:** adversarial task design, LLM benchmarking, pass@k difficulty calibration, reward-hacking mitigation, Terminus-2 / Harbor, prompt and context engineering, MCP
+- **Testing and DevOps:** pytest, Vitest, Playwright, Docker, GitHub Actions CI/CD, Git, Linux, AWS, GPU VMs, Blender (headless)
+- **AI coding tools:** Claude Code (skills, subagents, multi-agent workflows), OpenAI Codex
 
-#### 🧪 Funny Tools  
-Collection of JavaScript mini-tools  
-- Password Generator (funny + strong)  
-- Fake Hacker Terminal simulation
+## Education
 
-#### 📝 Basic Todo App  
-Add/delete task manager with clean UI
+- **B.Tech in Artificial Intelligence and Machine Learning**, Nalla Narsimha Reddy Group of Institutions, Hyderabad (2022 – 2026) · CGPA 8.84/10
 
----
+## Get in touch
 
-### 💼 Internship
+Most of my production work, including TunePixel Studio, lives in private repositories. I'm happy to walk through the code and architecture in an interview.
 
-**Software Developer Intern – TURTIL**  
-*May 2025 – June 2025*  
-- Built a full-stack **AI-powered attention engine** using Python, FastAPI & Scikit-learn  
-- Designed REST APIs, implemented rule-based ML nudges  
-- Dockerized the backend and deployed it for evaluation  
-- Received positive feedback for delivering ahead of deadlines  
-- Practiced clean code, modularization, and collaboration in a 2-member team
-
----
-
-### 📫 Let's Connect!
-
-- **Email**: [sparkyvenkat999@gmail.com](mailto:sparkyvenkat999@gmail.com)  
-- **LinkedIn**: [linkedin.com/in/venkateshgandham](https://linkedin.com/in/venkateshgandham)  
-- **GitHub**: [github.com/gandham-venkatesh](https://github.com/gandham-venkatesh)
-
----
-
-> “Be so rooted that no storm can shake you.” 🌱
+**Email:** [venkateshgandham1004@gmail.com](mailto:venkateshgandham1004@gmail.com) · **LinkedIn:** [linkedin.com/in/venkateshgandham](https://www.linkedin.com/in/venkateshgandham)
