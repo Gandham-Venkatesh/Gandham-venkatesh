@@ -1,10 +1,18 @@
+<div align="center">
+
 # Venkatesh Gandham
+
+<p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1500&color=2F81F7&center=true&vCenter=true&width=620&lines=Building+AI+products+end+to+end;Founder+%26+Full-Stack+Engineer+at+TunePixel+Studio;Previously+AI+Evaluation+Engineer+at+Handshake+AI;Open+to+full-stack+and+AI+engineering+roles" alt="Building AI products end to end. Founder and Full-Stack Engineer at TunePixel Studio. Previously AI Evaluation Engineer at Handshake AI. Open to full-stack and AI engineering roles." /></p>
 
 **Full-stack software engineer · AI and computer vision · LLM evaluation**
 
 Hyderabad, India · Open to full-stack, backend and AI engineering roles in India, remote, or abroad with visa sponsorship
 
 [LinkedIn](https://www.linkedin.com/in/venkateshgandham) · [Email](mailto:venkateshgandham1004@gmail.com) · [TunePixel Studio](https://tunepixelstudio.com)
+
+<p><img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,react,nextjs,tailwind,nodejs,fastapi,flask,postgres,mongodb,sqlite,pytorch,opencv,sklearn,docker,githubactions,aws,linux,git,blender,vitest&perline=12" alt="Python, TypeScript, JavaScript, Java, C++, React, Next.js, Tailwind CSS, Node.js, FastAPI, Flask, PostgreSQL, MongoDB, SQLite, PyTorch, OpenCV, scikit-learn, Docker, GitHub Actions, AWS, Linux, Git, Blender, Vitest" /></p>
+
+</div>
 
 I build AI products end to end, from the API and job queue to the model and the interface. I solo-built TunePixel Studio, a live B2B SaaS for car dealerships, and I designed adversarial evaluation tasks for frontier language models at Handshake AI.
 
