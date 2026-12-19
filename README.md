@@ -8,7 +8,7 @@
 
 📍 Hyderabad, India · Open to full-stack, backend and AI engineering roles in India, remote, or abroad with visa sponsorship
 
-[LinkedIn](https://www.linkedin.com/in/venkateshgandham) · [Email](mailto:venkateshgandham1004@gmail.com) · [TunePixel Studio](https://tunepixelstudio.com)
+<p><a href="https://www.linkedin.com/in/venkateshgandham"><img src="https://skillicons.dev/icons?i=linkedin" height="20" align="absmiddle" alt="" /> LinkedIn</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:venkateshgandham1004@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=light" height="20" align="absmiddle" alt="" /> Email</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://tunepixelstudio.com"><img src="assets/tunepixel.png" height="20" align="absmiddle" alt="" /> TunePixel Studio</a></p>
 
 <p><img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,react,nextjs,tailwind,nodejs,fastapi,flask,postgres,mongodb,sqlite,pytorch,opencv,sklearn,docker,githubactions,aws,linux,git,blender,vitest&perline=12" alt="Python, TypeScript, JavaScript, Java, C++, React, Next.js, Tailwind CSS, Node.js, FastAPI, Flask, PostgreSQL, MongoDB, SQLite, PyTorch, OpenCV, scikit-learn, Docker, GitHub Actions, AWS, Linux, Git, Blender, Vitest" /></p>
 
