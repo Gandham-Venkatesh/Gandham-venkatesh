@@ -6,7 +6,7 @@
 
 **Full-stack software engineer · AI and computer vision · LLM evaluation**
 
-Hyderabad, India · Open to full-stack, backend and AI engineering roles in India, remote, or abroad with visa sponsorship
+📍 Hyderabad, India · Open to full-stack, backend and AI engineering roles in India, remote, or abroad with visa sponsorship
 
 [LinkedIn](https://www.linkedin.com/in/venkateshgandham) · [Email](mailto:venkateshgandham1004@gmail.com) · [TunePixel Studio](https://tunepixelstudio.com)
 
@@ -16,13 +16,21 @@ Hyderabad, India · Open to full-stack, backend and AI engineering roles in Indi
 
 I build AI products end to end, from the API and job queue to the model and the interface. I solo-built TunePixel Studio, a live B2B SaaS for car dealerships, and I designed adversarial evaluation tasks for frontier language models at Handshake AI.
 
-## Experience
+## ⚡ Highlights
+
+| 3,700+ | 40+ | 0.65 → 0.83 | 1,200+ |
+| :---: | :---: | :---: | :---: |
+| backend tests in CI | accepted AI eval tasks | IoU on a model I trained | commits on a solo-built SaaS |
+
+## 💼 Experience
 
 ### Founder & Full-Stack Engineer · [TunePixel Studio](https://tunepixelstudio.com)
 
 *Aug 2025 – present · Hyderabad, India*
 
 TunePixel turns car dealers' lot photos into studio-quality marketing images. I built it alone, from architecture to deployment.
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 - **Backend:** FastAPI and SQLAlchemy, a durable job queue (leases, retries, idempotency, circuit breaker) around external AI image and video services, a 360° spin-video pipeline (FFmpeg, PyAV), and a REST API with API keys and HMAC-signed webhooks
 - **Frontend:** a Next.js, React and TypeScript dealer portal with a human review step that checks every image against its source photo, plus an in-browser WebGL photo editor (masking, heal/clone, undo history, before/after)
@@ -34,6 +42,8 @@ TunePixel turns car dealers' lot photos into studio-quality marketing images. I 
 
 *Aug 2026 – Oct 2026 · Remote*
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+
 - Authored 40+ accepted adversarial evaluation tasks used to benchmark frontier language models, each clearing a 14-stage automated review (task soundness, verifier security, difficulty gating)
 - Calibrated difficulty so that fewer than 40% of agent trials succeed while every task stays solvable by a qualified engineer
 - Wrote deterministic reference simulators in Python for concurrency-heavy domains, including a preemptive real-time kernel with priority inheritance and deadlock-cycle detection
@@ -44,31 +54,49 @@ TunePixel turns car dealers' lot photos into studio-quality marketing images. I 
 
 *May 2025 – Jun 2025 · Hyderabad, India*
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
 - Built an AI-based recommendation engine with Python, FastAPI and scikit-learn that combines trained ML models with rule logic to generate personalized nudges
 - Developed and tested its REST APIs and containerized the application with Docker
 
-## Projects
+## 🚀 Projects
 
-- **[LootWatch](https://github.com/Gandham-Venkatesh/offerzone)**: a real-time price-error monitor for Indian stores (Flipkart, Croma, Reliance Digital, Ajio and more) and 27 public Telegram deal channels. It sends prioritized alerts through ntfy with SQLite deduplication and runs every 5 minutes on GitHub Actions, backed by 380+ automated tests. *Python, SQLite, GitHub Actions*
-- **[Offline GPT](https://github.com/Gandham-Venkatesh/OfflineGPT-Android)**: a fully offline AI chat app. An Android frontend talks to a FastAPI and llama.cpp backend on Termux, running TinyLLaMA locally with no internet access. *Android, FastAPI, llama.cpp*
-- **CineRecommend**: a full-stack movie recommender with a React frontend and a Flask REST API with JWT authentication, serving a hybrid scikit-learn recommendation engine. *React, Flask, scikit-learn*
+### [LootWatch](https://github.com/Gandham-Venkatesh/offerzone)
 
-## Tech stack
+A real-time price-error monitor for Indian stores (Flipkart, Croma, Reliance Digital, Ajio and more) and 27 public Telegram deal channels. It sends prioritized alerts through ntfy with SQLite deduplication and runs every 5 minutes on GitHub Actions, backed by 380+ automated tests.
 
-- **Languages:** Python, TypeScript, JavaScript, SQL, Java, C/C++
-- **Backend:** FastAPI, SQLAlchemy, Node.js, Flask, REST APIs, job queues, webhooks, JWT auth
-- **Frontend:** React, Next.js, Tailwind CSS, Zustand, WebGL
-- **Databases:** PostgreSQL, SQLite, Microsoft SQL Server, MongoDB
-- **AI and ML:** PyTorch, U-Net (segmentation_models_pytorch), OpenCV, scikit-learn, Pandas, NumPy, SAM 3, BiRefNet
-- **LLM evaluation:** adversarial task design, LLM benchmarking, pass@k difficulty calibration, reward-hacking mitigation, Terminus-2 / Harbor, prompt and context engineering, MCP
-- **Testing and DevOps:** pytest, Vitest, Playwright, Docker, GitHub Actions CI/CD, Git, Linux, AWS, GPU VMs, Blender (headless)
-- **AI coding tools:** Claude Code (skills, subagents, multi-agent workflows), OpenAI Codex
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white) ![ntfy](https://img.shields.io/badge/ntfy-317F6F?style=flat-square&logo=ntfy&logoColor=white)
 
-## Education
+### [Offline GPT](https://github.com/Gandham-Venkatesh/OfflineGPT-Android)
 
-- **B.Tech in Artificial Intelligence and Machine Learning**, Nalla Narsimha Reddy Group of Institutions, Hyderabad (2022 – 2026) · CGPA 8.84/10
+A fully offline AI chat app: an Android frontend talks to a FastAPI and llama.cpp backend on Termux, running TinyLLaMA locally with no internet access.
 
-## Get in touch
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![llama.cpp](https://img.shields.io/badge/llama.cpp-000000?style=flat-square) ![Termux](https://img.shields.io/badge/Termux-000000?style=flat-square)
+
+### CineRecommend
+
+A full-stack movie recommender with a React frontend and a Flask REST API with JWT authentication, serving a hybrid scikit-learn recommendation engine.
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+## 🧰 Tech stack
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | Python, TypeScript, JavaScript, SQL, Java, C/C++ |
+| **Backend** | FastAPI, SQLAlchemy, Node.js, Flask, REST APIs, job queues, webhooks, JWT auth |
+| **Frontend** | React, Next.js, Tailwind CSS, Zustand, WebGL |
+| **Databases** | PostgreSQL, SQLite, Microsoft SQL Server, MongoDB |
+| **AI and ML** | PyTorch, U-Net (segmentation_models_pytorch), OpenCV, scikit-learn, Pandas, NumPy, SAM 3, BiRefNet |
+| **LLM evaluation** | adversarial task design, LLM benchmarking, pass@k difficulty calibration, reward-hacking mitigation, Terminus-2 / Harbor, prompt and context engineering, MCP |
+| **Testing and DevOps** | pytest, Vitest, Playwright, Docker, GitHub Actions CI/CD, Git, Linux, AWS, GPU VMs, Blender (headless) |
+| **AI coding tools** | Claude Code (skills, subagents, multi-agent workflows), OpenAI Codex |
+
+## 🎓 Education
+
+**B.Tech in Artificial Intelligence and Machine Learning** · Nalla Narsimha Reddy Group of Institutions, Hyderabad · 2022 – 2026 · CGPA 8.84/10
+
+## 📫 Get in touch
 
 Most of my production work, including TunePixel Studio, lives in private repositories. I'm happy to walk through the code and architecture in an interview.
 
