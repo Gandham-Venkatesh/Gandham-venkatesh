@@ -8,13 +8,21 @@
 
 📍 Hyderabad, India · Open to full-stack, backend and AI engineering roles in India, remote, or abroad with visa sponsorship
 
-<p><a href="https://www.linkedin.com/in/venkateshgandham"><img src="https://skillicons.dev/icons?i=linkedin" height="20" align="absmiddle" alt="" /> LinkedIn</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:venkateshgandham1004@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=light" height="20" align="absmiddle" alt="" /> Email</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://tunepixelstudio.com"><img src="assets/tunepixel.png" height="20" align="absmiddle" alt="" /> TunePixel Studio</a></p>
+<p><a href="https://venkateshgandham.com"><img src="assets/website-icon.png" height="20" align="absmiddle" alt="" />&nbsp;Website</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/venkateshgandham"><img src="https://skillicons.dev/icons?i=linkedin" height="20" align="absmiddle" alt="" />&nbsp;LinkedIn</a><br /><a href="mailto:venkateshgandham1004@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=light" height="20" align="absmiddle" alt="" />&nbsp;Email</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://tunepixelstudio.com"><img src="assets/tunepixel.png" height="20" align="absmiddle" alt="" />&nbsp;TunePixel&nbsp;Studio</a></p>
 
 <p><img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,react,nextjs,tailwind,nodejs,fastapi,flask,postgres,mongodb,sqlite,pytorch,opencv,sklearn,docker,githubactions,aws,linux,git,blender,vitest&perline=12" alt="Python, TypeScript, JavaScript, Java, C++, React, Next.js, Tailwind CSS, Node.js, FastAPI, Flask, PostgreSQL, MongoDB, SQLite, PyTorch, OpenCV, scikit-learn, Docker, GitHub Actions, AWS, Linux, Git, Blender, Vitest" /></p>
 
 </div>
 
 I build AI products end to end, from the API and job queue to the model and the interface. I solo-built TunePixel Studio, a live B2B SaaS for car dealerships, and I designed adversarial evaluation tasks for frontier language models at Handshake AI.
+
+## 🌐 Website
+
+<a href="https://venkateshgandham.com"><img src="assets/website.jpg" width="100%" alt="venkateshgandham.com: my name, my portrait, 40 steel balls sorted on steps, a car photo before and after, and a price curve under an alarm, each in a room of its own colour" /></a>
+
+**[venkateshgandham.com](https://venkateshgandham.com)** shows what I built and how it works. It is a house cut open: a red ball rolls through every room and sets off what stands in it. My resume is there too, to read or to download.
+
+[Work](https://venkateshgandham.com/work) · [TunePixel Studio](https://venkateshgandham.com/work/tunepixel-studio) · [Experience](https://venkateshgandham.com/experience) · [About](https://venkateshgandham.com/about) · [Resume](https://venkateshgandham.com/resume) · [Contact](https://venkateshgandham.com/contact)
 
 ## ⚡ Highlights
 
@@ -100,4 +108,4 @@ A full-stack movie recommender with a React frontend and a Flask REST API with J
 
 Most of my production work, including TunePixel Studio, lives in private repositories. I'm happy to walk through the code and architecture in an interview.
 
-**Email:** [venkateshgandham1004@gmail.com](mailto:venkateshgandham1004@gmail.com) · **LinkedIn:** [linkedin.com/in/venkateshgandham](https://www.linkedin.com/in/venkateshgandham)
+**Website:** [venkateshgandham.com](https://venkateshgandham.com) · **Email:** [venkateshgandham1004@gmail.com](mailto:venkateshgandham1004@gmail.com) · **LinkedIn:** [linkedin.com/in/venkateshgandham](https://www.linkedin.com/in/venkateshgandham)
